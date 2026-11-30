@@ -1,0 +1,39 @@
+run,mode,ops_per_sec
+# date: 2026-11-28 18:18:07
+# cpu: AMD Ryzen 7 4700U with Radeon Graphics          (8 logical cpus)
+# os: Windows
+# compiler: g++ 15.2.0
+# flags: -std=c++20 -O3 -march=native -DNDEBUG
+# pinned: consumer=cpu0 producer=cpu2
+# capacity: 131072 slots, items/run: 100000000, batch: 256, runs: 10
+# notes: plugged in, Best performance power mode
+1,single,100178207
+1,proxy,82659445
+1,bulk,3051357396
+2,single,92480751
+2,proxy,85254654
+2,bulk,3345566957
+3,single,100831954
+3,proxy,85364831
+3,bulk,3215578836
+4,single,102515904
+4,proxy,86160073
+4,bulk,2844723607
+5,single,101251683
+5,proxy,86035996
+5,bulk,3266948931
+6,single,101870765
+6,proxy,85019489
+6,bulk,3396958363
+7,single,100362157
+7,proxy,85027926
+7,bulk,3456595530
+8,single,100522011
+8,proxy,85746909
+8,bulk,3368602603
+9,single,100452973
+9,proxy,85421089
+9,bulk,3404742125
+10,single,103182701
+10,proxy,85487044
+10,bulk,3375903476
