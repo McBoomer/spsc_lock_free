@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="448" viewBox="-4 -4 648 362" role="img" aria-label="a bit mask instead of % took the talk's best queue from 165m to 691m ops/s"><style>
+text { fill: #ece3d6; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+.muted { fill: #a09280; } .bold { font-weight: 600; }
+.rule { stroke: #3a322b; fill: none; }
+.bar { fill: #6b5f53; } .bar.hot { fill: #e3895e; } .bar.ref { opacity: 0.55; }
+.box { fill: none; stroke: #6b5f53; stroke-width: 1.25; } .box.ro { fill: #2a231d; }
+.box.shared { fill: rgba(227,137,94,0.16); stroke: #e3895e; stroke-width: 2; }
+.link { stroke: #a09280; stroke-width: 1.25; fill: none; } .head { fill: #a09280; }
+</style>
+          <line class="rule" x1="200" y1="4" x2="200" y2="342"/>
+          <text x="0" y="21" font-size="13" class="bold">mutex queue</text>
+          <text x="0" y="37" font-size="11.5" class="muted">not lock-free</text>
+          <rect class="bar" x="200" y="16" width="2.5" height="16" rx="2"/>
+          <text x="210.5" y="28" font-size="12" class="muted">5.8m</text>
+
+          <text x="0" y="59" font-size="13" class="bold">fifo2</text>
+          <text x="0" y="75" font-size="11.5" class="muted">atomic cursors, seq_cst</text>
+          <rect class="bar" x="200" y="54" width="5.5" height="16" rx="2"/>
+          <text x="213.5" y="66" font-size="12" class="muted">12.6m</text>
+
+          <text x="0" y="97" font-size="13" class="bold">fifo3</text>
+          <text x="0" y="113" font-size="11.5" class="muted">acquire/release + padding</text>
+          <rect class="bar" x="200" y="92" width="18.2" height="16" rx="2"/>
+          <text x="226.2" y="104" font-size="12" class="muted">41.9m</text>
+
+          <text x="0" y="135" font-size="13" class="bold">fifo4</text>
+          <text x="0" y="151" font-size="11.5" class="muted">cached cursors</text>
+          <rect class="bar" x="200" y="130" width="71.7" height="16" rx="2"/>
+          <text x="279.7" y="142" font-size="12" class="muted">165.1m</text>
+
+          <text x="0" y="173" font-size="13" class="bold">fifo5</text>
+          <text x="0" y="189" font-size="11.5" class="muted">zero-copy proxies, still %</text>
+          <rect class="bar" x="200" y="168" width="70.7" height="16" rx="2"/>
+          <text x="278.7" y="180" font-size="12" class="muted">162.8m</text>
+
+          <text x="0" y="211" font-size="13" class="bold">fifo4a</text>
+          <text x="0" y="227" font-size="11.5" class="muted">bit mask instead of %</text>
+          <rect class="bar hot" x="200" y="206" width="300" height="16" rx="2"/>
+          <text x="508" y="218" font-size="12" class="bold">690.7m, 4.2x fifo4</text>
+
+          <line class="rule" x1="0" y1="242" x2="640" y2="242"/>
+          <text x="0" y="262" font-size="11.5" class="muted">other spsc queues, same benchmark</text>
+
+          <text x="0" y="289" font-size="13" class="bold">boost.lockfree</text>
+          <text x="0" y="305" font-size="11.5" class="muted">fixed-size spsc_queue</text>
+          <rect class="bar ref" x="200" y="284" width="44.3" height="16" rx="2"/>
+          <text x="252.3" y="296" font-size="12" class="muted">101.9m</text>
+
+          <text x="0" y="327" font-size="13" class="bold">rigtorp spscqueue</text>
+          <text x="0" y="343" font-size="11.5" class="muted">cached cursors</text>
+          <rect class="bar ref" x="200" y="322" width="143.6" height="16" rx="2"/>
+          <text x="351.6" y="334" font-size="12" class="muted">330.7m</text>
+        </svg>
