@@ -46,7 +46,7 @@
 
 namespace spsc {
 
-	inline constexpr std::size_t kCacheLine = 128; // 128 not 64, adjacent line prefetcher pulls pairs
+	inline constexpr std::size_t kCacheLine = 128; // 128 padding constatn that prevents false sharing
 
 	template <typename T> concept ZeroCopyable = std::is_trivially_copyable_v<T>
 		&& std::is_trivially_default_constructible_v<T>
