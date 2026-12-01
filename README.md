@@ -1,4 +1,3 @@
-(had to wipe and recommit everything)
 <div align="center">
 
 <picture>
