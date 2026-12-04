@@ -36,4 +36,4 @@ for steadier numbers, plug your laptop in and pick two physical cores, not hyper
 
 ---
 
-made by [muadh khan](https://github.com/McBoomer) in markham, based on [charles frasch's cppcon 2023 talk](https://github.com/CharlesFrasch/cppcon2023). feedback and issues are always welcome.
+made by [muadh khan](https://github.com/McBoomer) in markham, based on [charles frasch's cppcon 2023 talk]([https://github.com/CharlesFrasch/cppcon2023](https://www.youtube.com/watch?v=K3P_Lmq6pw0&t)). feedback and issues are always welcome.
