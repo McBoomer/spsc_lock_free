@@ -4,8 +4,8 @@ this is a single-file, dependency-free c++20 lock-free queue for one producer an
 
 i built it while working through charles frasch's cppcon 2023 talk, [*spsc lock-free, wait-free fifo from the ground up*](https://github.com/CharlesFrasch/cppcon2023). after reaching his final version, i kept going and added:
 
-- a power-of-two capacity, so a bitmask (bitwise AND - 1) replaces the % operator
-- 128-byte padding, so the two threads never fight over a cache line
+- a bitmask locks the capacity to a power of two and uses bitwise AND - 1 operation to replace the % operator, one of the slowest arithmetic operators in c++
+- 128-byte padding, so the two threads never fight over a cache line solving false  sharing
 - bulk push and pop, which send one signal per group of items instead of one per item (this is where the 33x jump comes from)
 - try_emplace with strong exception safety
 - zero-copy pusher and popper handles that write straight into the ring
