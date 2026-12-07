@@ -24,6 +24,8 @@ i checked it with threadsanitizer, addresssanitizer and ubsan, and they found no
 | single | 1 | **103.2** | 98.0 - 140.1 |
 | proxy | 1, in place | **86.5** | 85.4 - 87.1 |
 
+![Alt text](docs/img/run-1.png)
+
 *amd ryzen 7 4700u, windows 11, g++ 15.2.0 with -std=c++20 -O3 -march=native -DNDEBUG. consumer pinned to cpu 0, producer to cpu 2. 131,072 int64_t slots, 100m items per run, 10 runs per mode.*
 
 ## try it yourself
