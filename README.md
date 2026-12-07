@@ -12,7 +12,7 @@ i built it while working through charles frasch's cppcon 2023 talk, [*spsc lock-
 
 i checked it with threadsanitizer, addresssanitizer and ubsan, and they found no races, leaks or undefined behaviour. my favourite check: switching the publishing store to relaxed made threadsanitizer report a race straight away, which shows the memory ordering is doing real work.
 
-**if you want the full story (design notes, what went wrong, raw notes), it's on my site:** [muadhkhan.dev/writing/spsc-fifo](https://www.muadhkhan.dev/writing/spsc-fifo/)
+**i documented 30 runs, design decisions, what went wrong and my raw notes, it's on my site:** [muadhkhan.dev/writing/spsc-fifo](https://www.muadhkhan.dev/writing/spsc-fifo/)
 
 ## results
 
