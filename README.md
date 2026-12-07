@@ -23,6 +23,7 @@ i checked it with threadsanitizer, addresssanitizer and ubsan, and they found no
 | bulk | 1 per group of up to 256 | **3,386.5** | 3,019.8 - 3,571.4 |
 | single | 1 | **103.2** | 98.0 - 140.1 |
 | proxy | 1, in place | **86.5** | 85.4 - 87.1 |
+charles frasch achieved a peak throughput of ~165 million operations per second during his talk where my additions generated around 3.39 billion operations a second
 
 ![Alt text](docs/img/run-1.png)
 
