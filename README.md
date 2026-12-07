@@ -16,6 +16,8 @@ i checked it with threadsanitizer, addresssanitizer and ubsan, and they found no
 
 ## results
 
+![Alt text](docs/img/throughput.png)
+
 | mode | signals per item | median throughput (millions of items/sec) | min - max |
 | --- | --- | ---: | ---: |
 | bulk | 1 per group of up to 256 | **3,386.5** | 3,019.8 - 3,571.4 |
